@@ -1,0 +1,290 @@
+body{
+    font-family: "Asap", sans-serif;
+    color:white;
+    overflow:auto;
+    margin:0;
+    background-color:black;
+
+}
+
+.main{
+    background:url('images.jpeg');
+    height:100vh;
+    background-size:cover;
+    /* opacity:0.3; */
+}
+
+.nav{
+    display:flex;
+    width:100%;
+    height:5rem;
+    background-color:TRANSPARENT;
+    opacity:1;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.net-logo img{
+    height:5rem;
+    width:15rem;
+}
+.nav-options{
+    display:flex;
+    justify-content:space-evenly;
+}
+.nav-options button{
+    height:3rem;
+    width:7.5rem;
+    border:none;
+    background-color: red;
+    color:white;
+    font-size:1.5rem;
+    border-radius:15px;
+    margin-right:2rem;
+    margin-left:1rem;
+    opacity:1;
+    cursor:pointer;
+}
+
+.dropdown{
+    height:3rem;
+    width:7.5rem;
+    color:white;
+    background-color: transparent;
+    border-radius:1rem;
+    font-size:1rem;
+    cursor:pointer;
+    margin-left:-2rem;
+}
+.dropdown option{
+    margin-right:2rem;
+    text-align:right;
+}
+.intro{
+    width:70%;
+    height:32rem;
+    color:white;
+    background-color:transparent;
+    margin:auto;
+    opacity:1;
+    margin-top:2rem;
+    border-radius:2rem;
+}
+
+.big-font{
+    font-size:3rem;
+    text-align:center;
+    font-weight:700
+}
+.small-font{
+    font-size:2rem;
+    text-align:center;
+    font-weight:200;
+}
+.email-start{
+    display:flex;
+    align-items:center;
+    justify-content:center
+}
+.email-start input{
+    width:20rem;
+    height:4rem;
+    font-size:1.5rem;
+    border-radius:1rem;
+    cursor:pointer;
+    border:0.3rem solid black
+}
+.email-start button{
+    width:10rem;
+    height:4rem;
+    border-radius:1rem;
+    font-size:1.5rem;
+    color:white;
+    background-color: red;
+    cursor:pointer;
+}
+
+.below-main{
+    background: radial-gradient(50% 500% at 50% -420%, rgba(64, 97, 231, 0.4) 80%, rgba(0, 0, 0, 0.1) 100%), black;;
+    margin-top:-2rem;
+    height:100%;
+    width:100%;
+}
+
+.trending h1{
+    display:inline-block;
+    width:15rem;
+    padding-left: 1rem;
+    margin-top:2rem;
+    margin-left:2rem;
+}
+
+.trending-container{
+    display:flex;
+    margin-left:2rem;
+    padding-left:1rem;
+    justify-content:space-around;
+}
+.trending-container img{
+    margin-right:0.75rem;
+}
+
+
+.morereason{
+    display:inline-block;
+    width:15rem;
+    padding-left: 1rem;
+    margin-top:2rem;
+    margin-left:2rem;
+}
+.card-container{
+    display:flex;
+    flex-wrap:wrap;
+    width:90%;
+    justify-content:center;
+    margin-left:2rem;
+}
+
+.card{
+    width:530px;
+    height:200px;
+    padding:1rem;
+    border-radius:1rem;
+    margin:1rem;
+    background: linear-gradient(149deg, #192247 0%, #210e17 96.86%);
+}
+.card svg{
+    margin-left:30rem;
+    font-size:2rem;
+}
+
+
+
+.faqs h1{
+    width:20rem;
+    padding-left: 1rem;
+    margin-top:2rem;
+    margin-left:2rem;
+}
+
+.faq-container{
+    padding-left: 1rem;
+    margin-top:2rem;
+    margin-left:2rem;
+    margin-bottom:2rem;
+    width:90%;
+}
+
+.questions{
+    width:100%;
+    height:4rem;
+    background-color:rgb(80, 76, 76);
+    display:flex;
+    justify-content:space-between;
+    padding:0.5rem;
+    margin-bottom:1rem;
+}
+
+.questions h2{
+    margin-left:1.5rem;
+    width:30rem;
+    text-align:left;
+}
+
+.questions svg{
+    margin-top:2rem;
+    font-size:1.5rem;
+}
+
+
+.new-login{
+    width:90%;
+    padding-left: 1rem;
+    margin-top:5rem;
+    margin-left:2rem;
+}
+.new-login p{
+    text-align:center;
+    font-size:1rem;
+    margin-bottom:2rem;
+}
+.email-start-1{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    margin:auto;
+}
+
+.email-start-1 input{
+    width:40rem;
+    height:3.5rem;
+    font-size:1.5rem;
+    border-radius:0.5rem;
+    cursor:pointer;
+    color:white;
+    border:0.1rem solid grey;
+    background-color:transparent;
+}
+
+.email-start-1 button{
+    width:10rem;
+    height:4rem;
+    border-radius:0.65rem;
+    font-size:1.5rem;
+    color:white;
+    background-color: red;
+    cursor:pointer;
+}
+
+
+
+.ending{
+    width:90%;
+    padding-left: 1rem;
+    margin-top:5rem;
+    margin-left:2rem;
+    height:100%;
+    background-color:black;
+}
+.ending span{
+    text-decoration:underline;
+}
+
+.grid-a{
+    display:grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1rem;
+    margin-top:2rem;
+    margin-bottom:5rem;
+    color:white;
+}
+.grid-a a{
+    color:white;
+    margin-left:1rem;
+}
+
+.dropdown-1{
+    height:2rem;
+    width:7.5rem;
+    color:white;
+    background-color: transparent;
+    border-radius:0.5rem;
+    font-size:1rem;
+    cursor:pointer;
+    margin-left:-2rem;
+}
+.dropdown-1 option{
+    margin-right:2rem;
+    text-align:right;
+}
+
+.netflix-india{
+    margin-top:4rem;
+    margin-bottom:5rem;
+}
+
+.footer{
+    margin-bottom:5rem;
+    background-color:black;
+}
